@@ -22,6 +22,125 @@ header h1 {
 font-size: 38px;
 }
 nav {
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدار | المعرفة والتطوير</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial;background:#f5f8fc;color:#172b4d;line-height:1.8}
+header{background:#102b50;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:28px;font-weight:bold;color:#ffd34e}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{padding:65px 8%;text-align:center;background:linear-gradient(135deg,#102b50,#1764a0);color:white}
+.hero h1{font-size:38px}
+.hero h1 span{color:#ffd34e}
+.hero p{font-size:18px;max-width:650px;margin:15px auto}
+.btn{display:inline-block;background:#ffd34e;color:#102b50;padding:12px 25px;border-radius:9px;text-decoration:none;font-weight:bold;margin-top:15px}
+section{padding:45px 7%}
+.heading{text-align:center;margin-bottom:30px}
+.heading h2{color:#14558a;font-size:27px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:white;padding:23px;border-radius:15px;box-shadow:0 4px 15px #102b5012;border-bottom:4px solid #ffd34e}
+.card h3{color:#14558a}
+.card a{color:#1764a0;text-decoration:none;font-weight:bold}
+.about{background:#eaf2fa;text-align:center}
+.articles .card{border-bottom:4px solid #1764a0}
+.cta{background:#102b50;color:white;text-align:center;border-radius:18px;padding:35px 20px}
+footer{background:#0b1d34;color:#dce7f5;text-align:center;padding:25px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">مدار ◉</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#development">مساحة للتطوير</a>
+<a href="#about">من نحن</a>
+<a href="#articles">المقالات</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>أهلاً بك في <span>مدار</span></h1>
+<p>مساحتك لاكتشاف المعرفة، وتطوير مهاراتك، واستكشاف الأفكار التي تصنع مستقبلاً أفضل.</p>
+<a class="btn" href="#development">اكتشف عالم مدار</a>
+</div>
+
+<section id="development">
+<div class="heading">
+<h2>مساحة للتطوير</h2>
+<p>ابدأ رحلتك نحو التعلم والإبداع والتقدم</p>
+</div>
+<div class="cards">
+<div class="card">
+<h3>🌱 تطوير الذات</h3>
+<p>اكتشف طرق بناء الثقة بالنفس وإدارة الوقت وتطوير قدراتك.</p>
+<a href="#articles">اكتشف المزيد ←</a>
+</div>
+<div class="card">
+<h3>🤖 التكنولوجيا والذكاء الاصطناعي</h3>
+<p>تعرف على عالم التكنولوجيا والبرمجة وأدوات الذكاء الاصطناعي.</p>
+<a href="#articles">اكتشف المزيد ←</a>
+</div>
+<div class="card">
+<h3>📚 التعلم والمعرفة</h3>
+<p>وسّع آفاقك واكتسب معلومات ومهارات جديدة كل يوم.</p>
+<a href="#articles">اكتشف المزيد ←</a>
+</div>
+<div class="card">
+<h3>💡 المشاريع والأفكار</h3>
+<p>اكتشف أفكاراً إبداعية ومشاريع تساعدك على تحويل طموحك إلى عمل.</p>
+<a href="#articles">اكتشف المزيد ←</a>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="heading">
+<h2>من نحن؟</h2>
+<p>مدار منصة معرفية عربية تهدف إلى نشر المعرفة وتشجيع التعلم المستمر وتطوير الإنسان، من خلال محتوى مبسط وأفكار ملهمة.</p>
+</div>
+</section>
+
+<section class="articles" id="articles">
+<div class="heading">
+<h2>من مكتبة مدار</h2>
+<p>أفكار وموضوعات تستحق وقتك</p>
+</div>
+<div class="cards">
+<div class="card">
+<h3>كيف تطور نفسك كل يوم؟</h3>
+<p>خطوات بسيطة لبناء عادات إيجابية وتحقيق تقدم مستمر.</p>
+</div>
+<div class="card">
+<h3>الذكاء الاصطناعي ومستقبلنا</h3>
+<p>تعرف على فرص التكنولوجيا وكيف يمكن أن تستفيد منها.</p>
+</div>
+<div class="card">
+<h3>من الفكرة إلى المشروع</h3>
+<p>كيف تحول فكرة صغيرة إلى مشروع قابل للتطوير؟</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="cta">
+<h2>رحلتك تبدأ من هنا</h2>
+<p>تعلم اليوم، وطوّر مهاراتك، واصنع غداً أفضل.</p>
+<a class="btn" href="#home">اكتشف مدار</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 مدار - مساحة للمعرفة والتطوير</p>
+<p>معاً نحو مستقبل أفضل 🌟</p>
+</footer>
+</body>
+</html>
+
 background: #203b59;
 padding: 15px;
 text-align: center;
